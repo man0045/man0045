@@ -4,11 +4,11 @@
 <img align = "right" alt = "coding" width="300" src = "https://media0.giphy.com/media/HscDLzkO8EOTmgkhQP/giphy.gif?cid=ecf05e4739biuui6xfhrl2wm8dk656pl5chwizgw48yeosyp&ep=v1_gifs_search&rid=giphy.gif&ct=g">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=man0045&label=Profile%20views&color=0e75b6&style=flat" alt="man0045" /> </p>
 
-- 🔭 I’m currently working on [Dynammic Programming in October](https://github.com/man0045/Data_Structure_with_Cpp)
+- 🔭 I’m currently working for mastering [DataStructure](https://github.com/man0045/Data_Structure_with_Cpp)
 
-- 🌱 I’m currently learning **deep learning,**
+- 🌱 I’m currently learning **deep DataScience,**
 
-- 💬 Ask me about **Data Structure and algorithm , Python, Frontend Development**
+- 💬 Ask me about **Data Structure and algorithm , Python, Frontend Development machineLearning MERN**
 
 - 📫 How to reach me **mannuchaurasiya36@gmail.com**
 
