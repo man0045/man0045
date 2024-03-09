@@ -6,7 +6,7 @@
 
 - 🔭 I’m currently working for mastering [DataStructure](https://github.com/man0045/Data_Structure_with_Cpp)
 
-- 🌱 I’m currently learning **deep DataScience,**
+- 🌱 I’m currently learning **DataScience,**
 
 - 💬 Ask me about **Data Structure and algorithm , Python, Frontend Development machineLearning MERN**
 
