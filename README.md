@@ -127,7 +127,7 @@ A typical lakehouse pattern: ingest, clean, enrich and serve data in stages. The
   <img width="100%" alt="Animated GitHub contributions snake" src="https://raw.githubusercontent.com/man0045/man0045/output/github-contribution-grid-snake.svg" />
 </picture>
 
-[Workflow status](https://github.com/man0045/man0045/actions/workflows/blank.yml)
+[Workflow status](https://github.com/man0045/man0045/actions/workflows/contribution-snake.yml)
 </details>
 
 <details>
