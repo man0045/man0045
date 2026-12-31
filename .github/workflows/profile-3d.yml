@@ -1,0 +1,74 @@
+name: 3D contribution calendar
+
+on:
+  schedule:
+    - cron: '43 19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-3d.yml'
+      - 'README.md'
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-3d.yml'
+      - 'README.md'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-calendar-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Generate 3D calendar
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Verify and stage generated SVGs
+        run: |
+          mkdir -p dist
+          test -s profile-3d-contrib/profile-green.svg
+          test -s profile-3d-contrib/profile-night-green.svg
+          cp profile-3d-contrib/profile-green.svg profile-3d-contrib/profile-night-green.svg dist/
+      - name: Upload generated graphics
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: profile-calendar
+          path: dist/*.svg
+          if-no-files-found: error
+          retention-days: 7
+
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Download verified SVGs
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: profile-calendar
+          path: dist
+      - name: Publish graphics only
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
+        with:
+          github_token: ${{ github.token }}
+          publish_branch: profile-3d
+          publish_dir: dist
+          keep_files: true
+          force_orphan: false
+          commit_message: 'chore: refresh profile calendar'
