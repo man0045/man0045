@@ -13,45 +13,43 @@
 ![Followers](https://img.shields.io/github/followers/man0045?label=Followers&style=flat-square&color=0891B2)
 ![Total Stars](https://img.shields.io/github/stars/man0045?label=Total%20Stars&style=flat-square&color=0891B2)
 
+<p><b>Data pipelines · Cloud platforms · Distributed processing · Software engineering</b></p>
+
 </div>
 
 ## About me
 
-I'm a Data Engineer based in India, working on reliable data pipelines, distributed processing and cloud-based data platforms. I enjoy transforming raw data into trusted, analytics-ready datasets, solving algorithmic problems and building practical software.
+I'm Mannu, a Data Engineer in India who enjoys building reliable data pipelines, transforming raw data into analytics-ready datasets and solving interesting engineering problems.
 
-<div align="center">
+<table width="100%">
+<tr>
+<td align="center" width="50%"><h3>Data Engineer</h3><b>Tata Consultancy Services</b><br/>Cloud-based data processing</td>
+<td align="center" width="50%"><h3>Databricks Associate</h3><b>Certified</b><br/>Spark and lakehouse engineering</td>
+</tr>
+<tr>
+<td align="center"><h3>800+ DSA problems</h3><b>Problem solving</b><br/>Algorithms and data structures</td>
+<td align="center"><h3>B.Tech — CSE</h3><b>Data Science</b><br/>ABES Engineering College</td>
+</tr>
+</table>
 
-| Current role | Certification | Problem solving | Education |
-|:---:|:---:|:---:|:---:|
-| **Data Engineer @ TCS** | **Databricks Associate** | **800+ DSA problems** | **B.Tech, CSE (Data Science)** |
+## Professional experience
 
-</div>
+<table width="100%">
+<tr>
+<td width="27%" valign="top"><b>Tata Consultancy Services</b><br/><sub>Current role</sub></td>
+<td valign="top"><b>System Engineer · Data Engineering</b><br/>Working with AWS Glue, Apache Airflow, PySpark and SQL on data pipelines, transformations, orchestration and operational monitoring.</td>
+</tr>
+<tr>
+<td valign="top"><b>Infosys</b><br/><sub>Previous role</sub></td>
+<td valign="top"><b>System Engineer</b><br/>Built data processing skills using PySpark RDDs, DataFrames, joins, Spark SQL, SQL and medallion architecture.</td>
+</tr>
+<tr>
+<td valign="top"><b>Motherson Innovation Tech</b></td>
+<td valign="top"><b>Software Engineer Trainee</b><br/>Worked with Python, computer vision and OCR.</td>
+</tr>
+</table>
 
-- **Current focus:** Advanced Spark, data warehousing, cloud architecture, scalable systems and system design.
-- **Ask me about:** Python, SQL, PySpark, ETL/ELT, data modeling, DSA and machine learning.
-- **Learning:** Deeper AWS architecture, Azure data services and distributed system design.
-
-## Professional journey
-
-| Organization | Role | Core focus |
-|:---|:---|:---|
-| **Tata Consultancy Services** | System Engineer — Data Engineering | AWS Glue, Airflow, PySpark, SQL, ETL and monitoring |
-| **Infosys** | System Engineer Trainee | RDDs, DataFrames, Spark SQL, transformation and data processing |
-| **Motherson Innovation Tech** | Software Engineer Trainee | Python, computer vision and OCR |
-| **ABES Engineering College** | B.Tech — CSE (Data Science) | Computer science, algorithms and machine learning |
-
-## Engineering stack
-
-| Domain | Technologies |
-|:---|:---|
-| **Programming** | Python · SQL · Java · C++ · C · Bash · JavaScript |
-| **Data engineering** | Apache Spark · PySpark · Spark SQL · Databricks · Delta Lake · Apache Airflow |
-| **Data architecture** | ETL/ELT · Medallion architecture · Data warehousing · Dimensional modeling · SCD · Parquet |
-| **AWS** | S3 · Glue · Athena · CloudWatch · IAM · Lambda (learning) |
-| **Databases** | MySQL · MongoDB |
-| **Data science & AI** | Pandas · NumPy · Scikit-learn · Seaborn · OpenCV · NLP · TensorFlow |
-| **Software development** | Flask · REST APIs · React · Node.js · Express · HTML · CSS · Bootstrap |
-| **DevOps & tools** | Git · GitHub · GitHub Actions · Linux · Unix · VS Code |
+## Technical toolkit
 
 <div align="center">
 
@@ -65,43 +63,98 @@ I'm a Data Engineer based in India, working on reliable data pipelines, distribu
 
 </div>
 
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>☁️ Cloud & data platforms</h3>
+<b>AWS</b> — S3, Glue, Athena, CloudWatch and IAM<br/>
+<b>Databricks</b> — Spark and Delta Lake<br/>
+<b>Orchestration</b> — Apache Airflow<br/>
+<b>Learning</b> — AWS Lambda, Azure data services
+</td>
+<td width="50%" valign="top">
+<h3>⚡ Data engineering</h3>
+<b>Processing</b> — PySpark, RDDs, DataFrames and Spark SQL<br/>
+<b>Architecture</b> — ETL/ELT, Medallion, data warehousing<br/>
+<b>Modeling</b> — Star schema, snowflake schema, SCD<br/>
+<b>Storage</b> — Parquet, Delta Lake
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>💻 Software & algorithms</h3>
+<b>Languages</b> — Python, SQL, Java, C++, C, JavaScript, Bash<br/>
+<b>Databases</b> — MySQL, MongoDB<br/>
+<b>Development</b> — Flask, REST APIs, React, Node.js, Express, HTML, CSS, Bootstrap
+</td>
+<td valign="top">
+<h3>🧠 Data science & engineering tools</h3>
+<b>AI/ML</b> — Pandas, NumPy, Scikit-learn, OpenCV, NLP, TensorFlow, Seaborn<br/>
+<b>Tools</b> — Git, GitHub, GitHub Actions, Linux, Unix, VS Code
+</td>
+</tr>
+</table>
+
 ## Featured projects
 
-| Project | What it demonstrates | Stack |
-|:---|:---|:---|
-| **Data Lakehouse — Medallion Architecture** | Bronze, Silver and Gold layers; data cleansing, transformation and aggregation | Databricks, PySpark, Delta Lake, SQL |
-| [**ProctorSafe — AI Exam Proctoring**](https://github.com/man0045/ProctorSafe-Ai-Based-Exam-proctoring-System) | Automated exam monitoring, face and gaze detection, authentication and dashboards | Python, Flask, OpenCV, MySQL |
-| [**Text-O-Oper**](https://github.com/man0045/Text-o-oper) | Text summarization, language translation and handwriting recognition | Python, BART, MarianMT, EasyOCR |
-| [**Fraudulent Website Detection**](https://github.com/man0045/fraud-website-detection) | Machine learning classification and feature engineering; Pickle.ai second runner-up | Python, ML |
-| [**Data Structures & Algorithms**](https://github.com/man0045/Data_Structure_with_Cpp) | Algorithm practice and problem-solving patterns | C++ |
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>🏛️ Data Lakehouse</h3>
+<b>Medallion Architecture</b><br/>
+Designed Bronze, Silver and Gold layers for ingestion, cleaning, transformation, aggregation and analytics-ready datasets.
+<br/><br/><code>Databricks</code> <code>PySpark</code> <code>Delta Lake</code> <code>SQL</code>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/man0045/ProctorSafe-Ai-Based-Exam-proctoring-System">🎥 ProctorSafe</a></h3>
+<b>AI exam monitoring</b><br/>
+Face and gaze detection, automated violation monitoring, authentication and dashboards.
+<br/><br/><code>Python</code> <code>Flask</code> <code>OpenCV</code> <code>MySQL</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/man0045/Text-o-oper">📝 Text-O-Oper</a></h3>
+<b>Intelligent text processing</b><br/>
+Text summarization, language translation and handwritten text recognition.
+<br/><br/><code>Python</code> <code>BART</code> <code>MarianMT</code> <code>EasyOCR</code>
+</td>
+<td valign="top">
+<h3><a href="https://github.com/man0045/fraud-website-detection">🛡️ Fraudulent Website Detection</a></h3>
+<b>Machine learning classification</b><br/>
+Feature engineering and classification; second runner-up at Pickle.ai.
+<br/><br/><code>Python</code> <code>ML</code>
+</td>
+</tr>
+</table>
 
 ## Data engineering architecture
 
 ```mermaid
 flowchart LR
-    A[Data Sources] --> B[Ingestion]
-    B --> C[Bronze]
-    C --> D[Silver]
-    D --> E[Gold]
-    E --> F[Analytics / BI]
-    G[Apache Airflow] -. Orchestrates .-> B
+    A["Sources"] --> B["Ingestion"]
+    B --> C["Bronze — Raw"]
+    C --> D["Silver — Clean"]
+    D --> E["Gold — Curated"]
+    E --> F["Analytics / BI"]
+    G["Airflow"] -. Orchestrates .-> B
     G -. Orchestrates .-> D
     G -. Orchestrates .-> E
+    classDef input fill:#334155,stroke:#64748B,color:#FFFFFF
+    classDef bronze fill:#92400E,stroke:#D97706,color:#FFFFFF
+    classDef silver fill:#475569,stroke:#CBD5E1,color:#FFFFFF
+    classDef gold fill:#854D0E,stroke:#FACC15,color:#FFFFFF
+    classDef serving fill:#0E7490,stroke:#22D3EE,color:#FFFFFF
+    class A,B,G input
+    class C bronze
+    class D silver
+    class E gold
+    class F serving
 ```
 
-A typical lakehouse pattern: ingest, clean, enrich and serve data in stages. The diagram illustrates my technical focus, not a client-specific system.
+A reference lakehouse pattern, not a client-specific architecture. My current focus is advanced Spark, data warehousing, reliable orchestration, cloud architecture and scalable system design.
 
-## Achievements & certification
-
-- Databricks Associate certification
-- 800+ data structures and algorithms problems solved across platforms
-- Second runner-up — Pickle.ai Fraud Website Detection
-- Top 3 — Smart India Hackathon internal round
-- Hacktivate Hackathon finalist
-- Teaching Assistant — Data Structures in Python
-- Open-source contributor — Hacktoberfest (4/4 pull requests)
-
-## GitHub analytics
+## GitHub dashboard
 
 <div align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=man0045&theme=github_dark" alt="GitHub stars, commits, pull requests and issues" />
@@ -112,43 +165,53 @@ A typical lakehouse pattern: ingest, clean, enrich and serve data in stages. The
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=man0045&theme=github_dark" alt="GitHub contributions over the last year" />
 </div>
 
+
 ## Contribution activity
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=man0045&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Recent contribution activity graph" />
-</div>
 
-<details>
-<summary><b>View animated contribution snake</b></summary>
-<br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/man0045/man0045/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/man0045/man0045/output/github-contribution-grid-snake.svg" />
   <img width="100%" alt="Animated GitHub contributions snake" src="https://raw.githubusercontent.com/man0045/man0045/output/github-contribution-grid-snake.svg" />
 </picture>
 
-[Workflow status](https://github.com/man0045/man0045/actions/workflows/contribution-snake.yml)
-</details>
-
-<details>
-<summary><b>View 3D contribution calendar</b></summary>
 <br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/man0045/man0045/profile-3d/profile-night-green.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/man0045/man0045/profile-3d/profile-green.svg" />
   <img width="100%" alt="3D GitHub contribution calendar" src="https://raw.githubusercontent.com/man0045/man0045/profile-3d/profile-green.svg" />
 </picture>
 
-[Workflow status](https://github.com/man0045/man0045/actions/workflows/profile-3d.yml)
+</div>
+
+<details>
+<summary><b>Recent activity graph & workflow status</b></summary>
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=man0045&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Recent contribution activity graph" />
+
+</div>
+
+[Snake workflow](https://github.com/man0045/man0045/actions/workflows/contribution-snake.yml) · [3D calendar workflow](https://github.com/man0045/man0045/actions/workflows/profile-3d.yml)
+
 </details>
 
-<!-- The generated SVGs become available after the first successful main-branch workflow run. -->
+## Achievements & competitive programming
 
-## Competitive programming
+- 🏅 **Databricks Associate certification**
+- 💻 **800+ DSA problems** across platforms
+- 🏆 Second runner-up — Pickle.ai Fraud Website Detection
+- 🚀 Top 3 — Smart India Hackathon internal round
+- 🎯 Hacktivate Hackathon finalist
+- 🎓 Teaching Assistant — Data Structures in Python
+- 🌱 Open-source contributor — Hacktoberfest (4/4 pull requests)
 
-I practice data structures, algorithms and problem-solving patterns regularly.
+**Practice repositories:** [Data Structures with C++](https://github.com/man0045/Data_Structure_with_Cpp) · [Problem solving](https://github.com/man0045/problem-solving)
 
-[LeetCode profile](https://leetcode.com/Mannu_Chaurasiya/) · [GeeksforGeeks profile](https://auth.geeksforgeeks.org/user/aman45chaurasiya) · [DSA repository](https://github.com/man0045/Data_Structure_with_Cpp) · [Problem solving repository](https://github.com/man0045/problem-solving)
+**Coding profiles:** [LeetCode](https://leetcode.com/Mannu_Chaurasiya/) · [GeeksforGeeks](https://auth.geeksforgeeks.org/user/aman45chaurasiya)
 
 ## Let's connect
 
